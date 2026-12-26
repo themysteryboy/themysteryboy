@@ -1,1 +1,1 @@
-![Pixel snake following a sound wave](./wave.svg)
+![Pixel snake eating RUI](./wave.svg?v=rui)
