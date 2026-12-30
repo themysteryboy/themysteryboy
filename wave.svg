@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="848" height="144" viewBox="0 0 848 144">
 <title>RUI</title>
 <style>
-.grid{fill:#eaeef2}.dot{fill:#008d88;animation:10s linear infinite}.snake{fill:#5544cf;animation:run 10s linear infinite both}
-@media(prefers-color-scheme:dark){.grid{fill:#1b222c}.dot{fill:#35ded0}.snake{fill:#a997ff}}
+.grid{fill:#808890;fill-opacity:0.15}.dot{fill:#008d88;animation:10s linear infinite}.snake{fill:#5544cf;animation:run 10s linear infinite both}
+@media(prefers-color-scheme:dark){.dot{fill:#35ded0}.snake{fill:#a997ff}}
 @keyframes run{
 0.000%{transform:translate(-30px,114px)}
 0.750%{transform:translate(-14px,114px)}
